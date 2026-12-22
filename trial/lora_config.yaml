@@ -1,0 +1,18 @@
+# LoRA微调配置
+model:
+  name: codeformer
+  pretrained_weights: weights/codeformer.pth
+
+data:
+  train_gt: training/gt
+  train_input: training/input
+  val_ratio: 0.1  # 10%数据用于验证
+
+training:
+  batch_size: 4
+  num_epochs: 50
+  learning_rate: 1e-4
+  lora_rank: 8
+  save_every: 10  # 每10个epoch保存一次
+
+device: cuda

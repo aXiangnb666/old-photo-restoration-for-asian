@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model weights / checkpoints / datasets (too large for Git)
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+*.npy
+datasets/
+experiments/
+training_states/
+
+# ComfyUI runtime
+ComfyUI/output/
+ComfyUI/input/
+ComfyUI/temp/
+ComfyUI/models/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
