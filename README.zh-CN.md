@@ -1,5 +1,7 @@
 # 老照片修复与上色（亚洲人像）
 
+[English](README.md) | **中文**
+
 面向中国家庭老照片的修复与上色：划痕、褪色、模糊人脸、缺失色彩。
 课程大作业，最终落地为一套 **ComfyUI 两段式工作流**（Qwen-Image-Edit 修结构 → Z-Image 补细节与上色），底层是微调过的 **DDColor** 上色基座，以及两次早期尝试（DeOldify、CodeFormer）。
 

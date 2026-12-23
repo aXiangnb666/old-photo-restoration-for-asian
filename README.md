@@ -1,5 +1,7 @@
 # Old Photo Restoration & Colorization for Asian Portraits
 
+**English** | [中文](README.zh-CN.md)
+
 Restoring and colorizing old Chinese family photos: scratches, faded tones, blurry faces and missing color.
 A course project that ended up as a **two-stage ComfyUI workflow** (Qwen-Image-Edit for structure, Z-Image for detail & color), built on top of a **fine-tuned DDColor** colorization baseline and two earlier attempts (DeOldify, CodeFormer).
 
